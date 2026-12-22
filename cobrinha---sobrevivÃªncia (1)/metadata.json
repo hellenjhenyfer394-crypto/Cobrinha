@@ -1,0 +1,6 @@
+{
+  "name": "Cobrinha - Sobrevivência",
+  "description": "Jogo mobile da cobrinha com 8 cenários dinâmicos, chefão com 3 fases, skins, upgrades e missões diárias. Criado por Kauã Reymon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

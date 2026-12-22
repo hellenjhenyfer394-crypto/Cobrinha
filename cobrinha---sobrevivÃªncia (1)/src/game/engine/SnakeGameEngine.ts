@@ -1,0 +1,1 @@
+export { SnakeGameEngine } from '../engine';
